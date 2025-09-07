@@ -1,9 +1,10 @@
-d19bdd59046afc0691a6e86ec69ba0eb *DESCRIPTION
+67efeecdae30a228757f83ab0a470611 *DESCRIPTION
 699388ee5c52853a6fef66f254fb939c *NAMESPACE
+4e460b4c60eefcf99ba8d14fe73b5a8d *NEWS.md
 2a17260402ccd6964d88a406d9e5ebbc *R/NMDS.R
 c78cc60cbfb64d49a773b7b0b6986c9c *R/check_nematode_genus.R
 ee533a3e48861a4a6535383f13a71573 *R/data.R
-068790d5dcac43e300844b2f0965e624 *R/ecological_indices.R
+5ce64d4958f9d2a0012a30c38286bd7a *R/ecological_indices.R
 cc237ba97846057b91d5b7c7ba4d9c96 *R/fuzzy_genus_match.R
 a5781663ae2c2b303ad0185249116519 *R/nematode_energy_flux.R
 4fdbf9f6e85a87ac361f3f6ed30bb771 *R/nematode_metabolic_footprints.R
@@ -11,7 +12,7 @@ c3b3b99c871d2c9bb3328fa984748cf9 *R/pcoa.R
 94576a54f05c149bb16be8a586773e02 *R/zzz.R
 ab1e6ad99658e1cdd581177269b6a606 *data/nematode.ave.mass.rda
 7d6bbd23d5b83c748c0c6c7bdbfbd941 *data/nematode.info.rda
-3c5c7d517e03331ab49f8051a72216fe *man/Ecological.Indices.Rd
+339a3c05eb402ab959bed1001ea12e27 *man/Ecological.Indices.Rd
 6705f5ccf7e5c03061f3f117677d1589 *man/NEF.Rd
 fc4282da86793a35128a7442cc47848e *man/NMF.Rd
 8e077f1df4a01b90b47d290f1bbd1259 *man/cal.BI.Rd
@@ -23,7 +24,7 @@ e3fda0ef625943e9e47996788740153d *man/cal.J.Rd
 56043199230b91226ce92829725d2f4e *man/cal.NCR.Rd
 b06a04ec1b999c5f2675d7c68b7f370a *man/cal.PPI.Rd
 b97cd681e7389287bd8c2d1b3fdd8c2f *man/cal.SI.Rd
-02eafbe7fc13e527302f029904ea95c2 *man/cal.SRI.Rd
+b451771503634c6280f101124b350029 *man/cal.SRI.Rd
 160a1ae6257635d3d3a10f72cd58de04 *man/cal.Simpson.Rd
 48c47d338f8372982af3fb89f698971d *man/cal.TD.Rd
 0f92a97226f6cd527749564675136593 *man/cal.WI.Rd

@@ -7,19 +7,17 @@
 \alias{cal.SRI.default}
 \title{Calculate Species Richness Index (SRI)}
 \usage{
-cal.SRI(data, total.abundance, method = "Margalef", ...)
+cal.SRI(data, method = "Margalef", ...)
 
-\method{cal.SRI}{data.frame}(data, total.abundance, method = "Margalef", ...)
+\method{cal.SRI}{data.frame}(data, method = "Margalef", ...)
 
-\method{cal.SRI}{matrix}(data, total.abundance, method = "Margalef", ...)
+\method{cal.SRI}{matrix}(data, method = "Margalef", ...)
 
-\method{cal.SRI}{default}(data, total.abundance, method = "Margalef", ...)
+\method{cal.SRI}{default}(data, method = "Margalef", ...)
 }
 \arguments{
 \item{data}{\code{data.frame} or \code{matrix}. The nematode abundance table where rows represent samples and columns represent nematode genera.
 Each element indicates the count of a specific nematode genus in the corresponding sample. Row names must be sample names, and column names must be nematode genus names.}
-
-\item{total.abundance}{\code{data.frame}. A data frame with sample names as row names and a single column containing the total nematode abundance for each sample.}
 
 \item{method}{The method used to calculate the Species Richness Index. Default is \code{"Margalef"}.
 Supported methods are \code{"Margalef"} and \code{"Menhinick"}. Only one method can be specified.
@@ -46,9 +44,5 @@ df <- data.frame(
   Pratylenchus = c(8, 12, 10),
   row.names = c("A", "B", "C")
 )
-abundance <- data.frame(
-  abundance = c(100, 150, 120),
-  row.names = c("A", "B", "C")
-)
-cal.SRI(data = df, total.abundance = abundance, method = "Margalef")
+cal.SRI(data = df, method = "Margalef")
 }

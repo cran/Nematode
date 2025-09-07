@@ -7,37 +7,13 @@
 \alias{Ecological.Indices.default}
 \title{Calculate Ecological Indices of Nematodes}
 \usage{
-Ecological.Indices(
-  data,
-  indices = "All",
-  total.abundance = NULL,
-  method = NULL,
-  ...
-)
+Ecological.Indices(data, indices = "All", method = NULL, ...)
 
-\method{Ecological.Indices}{data.frame}(
-  data,
-  indices = "All",
-  total.abundance = NULL,
-  method = NULL,
-  ...
-)
+\method{Ecological.Indices}{data.frame}(data, indices = "All", method = NULL, ...)
 
-\method{Ecological.Indices}{matrix}(
-  data,
-  indices = "All",
-  total.abundance = NULL,
-  method = NULL,
-  ...
-)
+\method{Ecological.Indices}{matrix}(data, indices = "All", method = NULL, ...)
 
-\method{Ecological.Indices}{default}(
-  data,
-  indices = "All",
-  total.abundance = NULL,
-  method = NULL,
-  ...
-)
+\method{Ecological.Indices}{default}(data, indices = "All", method = NULL, ...)
 }
 \arguments{
 \item{data}{\code{data.frame} or \code{matrix}. The nematode abundance table where rows represent samples and columns represent nematode genera.
@@ -61,9 +37,6 @@ The following indices are supported:
 \item "SI" - Structure Index
 }
 Additionally, specifying \code{All} will calculate all supported indices. \code{All} is the default value.}
-
-\item{total.abundance}{A data.frame containing abundance information for the samples. It must match the row names of the input data.
-Default is \code{NULL}. This parameter is required when \code{indices} contains \code{SRI}.}
 
 \item{method}{The method to use for calculating the Species Richness Index. Default is \code{NULL}, which uses the default method \code{Margalef}. Options include:
 \itemize{
@@ -89,9 +62,5 @@ df <- data.frame(
   Pratylenchus = c(8, 12, 10),
   row.names = c("A", "B", "C")
 )
-abundance <- data.frame(
-  abundance = c(100, 150, 120),
-  row.names = c("A", "B", "C")
-)
-Ecological.Indices(data = df, indices = "All", total.abundance = abundance, method = "Menhinick")
+Ecological.Indices(data = df, indices = "All", method = "Menhinick")
 }
