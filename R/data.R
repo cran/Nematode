@@ -3,7 +3,7 @@
 #' A dataset containing taxonomic classification and functional traits of nematode genera,
 #' including feeding habits and ecological group (c-p value).
 #'
-#' @format A data frame with 2484 rows and 4 variables:
+#' @format A data frame with 2524 rows and 4 variables:
 #' \describe{
 #'   \item{Genus}{Nematode genus name (character), e.g. "Parascaris", "Heterakis"}
 #'   \item{Family}{Taxonomic family name (character), e.g. "Ascarididae", "Heterakidae"}
@@ -20,7 +20,7 @@
 #' }
 #'
 #' @source
-#' Nemaplex.UCDavis.edu; Revision Date: 07/08/2025; Accessed 07/16/2025
+#' Nemaplex.UCDavis.edu; Revision Date: 03/18/2026; Accessed 03/18/2026
 #' \itemize{
 #'   \item Website: \url{http://nemaplex.ucdavis.edu/}
 #' }
@@ -43,7 +43,7 @@
 #' compiled from morphological measurements and allometric scaling. Essential for metabolic rate calculations
 #' and size-spectrum analyses in soil ecology.
 #'
-#' @format A data frame with 987 rows and 4 variables:
+#' @format A data frame with 1094 rows and 4 variables:
 #' \describe{
 #'   \item{Genus}{Nematode genus name (character), taxonomically validated against Nemaplex database}
 #'   \item{Family}{Corresponding taxonomic family (character)}
@@ -52,7 +52,7 @@
 #'   }
 #'
 #' @source
-#' Nemaplex.UCDavis.edu; Revision Date: 07/08/2025; Accessed 07/16/2025
+#' Nemaplex.UCDavis.edu; Revision Date: 02/02/2026; Accessed 03/18/2026
 #' \itemize{
 #'   \item Website: \url{http://nemaplex.ucdavis.edu/}
 #' }

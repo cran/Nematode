@@ -1,11 +1,12 @@
 Package: Nematode
 Title: Ecological Indices Calculator for Nematode Communities
-Version: 0.2.1
-Date: 2025-08-08
+Version: 0.2.2
+Date: 2026-03-18
 Authors@R: c(
-    person("Yuxuan", "He", , "heyuxuan@henu.edu.cn", role = c("aut", "cre", "cph"),
+    person("Yuxuan", "He", , "heyuxuan0525@outlook.com", role = c("aut", "cre"),
            comment = c(ORCID = "0009-0007-1149-5554")),
-    person("Dong", "Wang", , "wangdong19882005@163.com", role = c("ths", "cph"))
+    person("Dong", "Wang", , "wangdong19882005@163.com", role = c("ths")),
+    person("Yuan", "Miao", , "miaoyuan0921@126.com", role = c("ths"))
   )
 Description: Provides a computational toolkit for analyzing nematode communities in ecological studies. 
     Includes methods to quantify nematode-based ecological indicators such as metabolic footprints, 
@@ -19,14 +20,14 @@ Imports: dplyr (>= 1.1.4), purrr (>= 1.0.4), stats, stringdist (>=
 BuildManual: no
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.2
 Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
+RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-09-07 02:29:19 UTC; 15225
-Author: Yuxuan He [aut, cre, cph] (ORCID:
-    <https://orcid.org/0009-0007-1149-5554>),
-  Dong Wang [ths, cph]
-Maintainer: Yuxuan He <heyuxuan@henu.edu.cn>
+Packaged: 2026-03-18 15:09:52 UTC; 15225
+Author: Yuxuan He [aut, cre] (ORCID: <https://orcid.org/0009-0007-1149-5554>),
+  Dong Wang [ths],
+  Yuan Miao [ths]
+Maintainer: Yuxuan He <heyuxuan0525@outlook.com>
 Repository: CRAN
-Date/Publication: 2025-09-07 22:00:51 UTC
+Date/Publication: 2026-03-19 08:20:16 UTC

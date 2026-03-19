@@ -890,8 +890,8 @@ cal.MI.data.frame <- function(data, ...) {
   if (!all(sapply(data, is.numeric))) {
     stop("The data contains non-numeric characters!")
   }
-  rel_data <- rel_abundance(data)
-  genus_info <- check_nematode_genus(colnames(rel_data), show.details = T)
+
+  genus_info <- check_nematode_genus(colnames(data), show.details = T)
   if (!all(genus_info$Exist)) {
     missing <- genus_info$Query.genus[!genus_info$Exist]
     stop(
@@ -913,8 +913,9 @@ cal.MI.data.frame <- function(data, ...) {
       ifelse(length(missing_cp) > 6, "...", "")
     )
   }
-  colnames(rel_data) <- genus_info$Genus[match(colnames(rel_data), genus_info$Genus)]
-  rel_data <- rel_data %>% dplyr::select(dplyr::all_of(genus_info$Genus[genus_info$Feeding_habit != "Plant feeders"]))
+  colnames(data) <- genus_info$Genus[match(colnames(data), genus_info$Genus)]
+  data <- data %>% dplyr::select(dplyr::all_of(genus_info$Genus[genus_info$Feeding_habit != "Plant feeders"]))
+  rel_data <- rel_abundance(data)
   cp_map <- stats::setNames(genus_info$CP_group, genus_info$Genus)
   cp_rel <- rel_data %>%
     dplyr::mutate(dplyr::across(dplyr::everything(), ~ .x * cp_map[dplyr::cur_column()]))
@@ -935,8 +936,8 @@ cal.MI.matrix <- function(data, ...) {
   if (!all(is.numeric(data))) {
     stop("The data contains non-numeric characters!")
   }
-  rel_data <- rel_abundance(data)
-  genus_info <- check_nematode_genus(colnames(rel_data), show.details = T)
+
+  genus_info <- check_nematode_genus(colnames(data), show.details = T)
   if (!all(genus_info$Exist)) {
     missing <- genus_info$Query.genus[!genus_info$Exist]
     stop(
@@ -958,9 +959,10 @@ cal.MI.matrix <- function(data, ...) {
       ifelse(length(missing_cp) > 6, "...", "")
     )
   }
-  colnames(rel_data) <- genus_info$Genus[match(colnames(rel_data), genus_info$Genus)]
+  colnames(data) <- genus_info$Genus[match(colnames(data), genus_info$Genus)]
   sel_col <- genus_info$Genus[genus_info$Feeding_habit != "Plant feeders"]
-  rel_data <- rel_data[, sel_col, drop = F]
+  data <- data[, sel_col, drop = F]
+  rel_data <- rel_abundance(data)
   cp_map <- stats::setNames(genus_info$CP_group, genus_info$Genus)
   cp_rel <- sweep(rel_data, 2, cp_map[colnames(rel_data)], "*")
   MI <- data.frame(
@@ -1017,8 +1019,8 @@ cal.PPI.data.frame <- function(data, ...) {
   if (!all(sapply(data, is.numeric))) {
     stop("The data contains non-numeric characters!")
   }
-  rel_data <- rel_abundance(data)
-  genus_info <- check_nematode_genus(colnames(rel_data), show.details = T)
+
+  genus_info <- check_nematode_genus(colnames(data), show.details = T)
   if (!all(genus_info$Exist)) {
     missing <- genus_info$Query.genus[!genus_info$Exist]
     stop(
@@ -1040,8 +1042,9 @@ cal.PPI.data.frame <- function(data, ...) {
       ifelse(length(missing_cp) > 6, "...", "")
     )
   }
-  colnames(rel_data) <- genus_info$Genus[match(colnames(rel_data), genus_info$Genus)]
-  rel_data <- rel_data %>% dplyr::select(dplyr::all_of(genus_info$Genus[genus_info$Feeding_habit == "Plant feeders"]))
+  colnames(data) <- genus_info$Genus[match(colnames(data), genus_info$Genus)]
+  data <- data %>% dplyr::select(dplyr::all_of(genus_info$Genus[genus_info$Feeding_habit == "Plant feeders"]))
+  rel_data <- rel_abundance(data)
   cp_map <- stats::setNames(genus_info$CP_group, genus_info$Genus)
   cp_rel <- rel_data %>%
     dplyr::mutate(dplyr::across(dplyr::everything(), ~ .x * cp_map[dplyr::cur_column()]))
@@ -1062,8 +1065,8 @@ cal.PPI.matrix <- function(data, ...) {
   if (!all(is.numeric(data))) {
     stop("The data contains non-numeric characters!")
   }
-  rel_data <- rel_abundance(data)
-  genus_info <- check_nematode_genus(colnames(rel_data), show.details = T)
+
+  genus_info <- check_nematode_genus(colnames(data), show.details = T)
   if (!all(genus_info$Exist)) {
     missing <- genus_info$Query.genus[!genus_info$Exist]
     stop(
@@ -1085,9 +1088,10 @@ cal.PPI.matrix <- function(data, ...) {
       ifelse(length(missing_cp) > 6, "...", "")
     )
   }
-  colnames(rel_data) <- genus_info$Genus[match(colnames(rel_data), genus_info$Genus)]
+  colnames(data) <- genus_info$Genus[match(colnames(data), genus_info$Genus)]
   sel_col <- genus_info$Genus[genus_info$Feeding_habit == "Plant feeders"]
-  rel_data <- rel_data[, sel_col, drop = F]
+  data <- data[, sel_col, drop = F]
+  rel_data <- rel_abundance(data)
   cp_map <- stats::setNames(genus_info$CP_group, genus_info$Genus)
   cp_rel <- sweep(rel_data, 2, cp_map[colnames(rel_data)], "*")
   PPI <- data.frame(

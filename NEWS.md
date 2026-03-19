@@ -1,4 +1,17 @@
-# Nematode 0.2.1
+# Nematode 0.2.2 (2026-03-18)
+
+## DATA UPDATES
+
+-   **Updated `nematode.info`:** Refreshed taxonomic and functional traits dataset (2,484 --> 2524 genera) from Nemaplex.UCDavis.edu (Revision Date: 03/18/2026).
+
+-   **Updated `nematode.ave.mass`:** Refreshed genus and family average body mass dataset (987 --> 1094 entries) from Nemaplex.UCDavis.edu (Revision Date: 03/18/2026).
+
+## BUG FIXES
+
+- Fixed various minor issues and improved overall stability.
+
+
+# Nematode 0.2.1 (2025-09-07)
 
 ## BUG FIXES
 

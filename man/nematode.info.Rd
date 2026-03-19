@@ -5,7 +5,7 @@
 \alias{nematode.info}
 \title{Nematode Taxonomic and Functional Traits}
 \format{
-A data frame with 2484 rows and 4 variables:
+A data frame with 2524 rows and 4 variables:
 \describe{
 \item{Genus}{Nematode genus name (character), e.g. "Parascaris", "Heterakis"}
 \item{Family}{Taxonomic family name (character), e.g. "Ascarididae", "Heterakidae"}
@@ -14,7 +14,7 @@ A data frame with 2484 rows and 4 variables:
 }
 }
 \source{
-Nemaplex.UCDavis.edu; Revision Date: 07/08/2025; Accessed 07/16/2025
+Nemaplex.UCDavis.edu; Revision Date: 03/18/2026; Accessed 03/18/2026
 \itemize{
 \item Website: \url{http://nemaplex.ucdavis.edu/}
 }

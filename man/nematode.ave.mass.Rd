@@ -5,7 +5,7 @@
 \alias{nematode.ave.mass}
 \title{Nematode Genus and Family Average Body Mass}
 \format{
-A data frame with 987 rows and 4 variables:
+A data frame with 1094 rows and 4 variables:
 \describe{
 \item{Genus}{Nematode genus name (character), taxonomically validated against Nemaplex database}
 \item{Family}{Corresponding taxonomic family (character)}
@@ -14,7 +14,7 @@ A data frame with 987 rows and 4 variables:
 }
 }
 \source{
-Nemaplex.UCDavis.edu; Revision Date: 07/08/2025; Accessed 07/16/2025
+Nemaplex.UCDavis.edu; Revision Date: 02/02/2026; Accessed 03/18/2026
 \itemize{
 \item Website: \url{http://nemaplex.ucdavis.edu/}
 }
