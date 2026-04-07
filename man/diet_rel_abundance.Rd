@@ -36,7 +36,7 @@ A data frame with five columns:
 \item{Op}{Relative or absolute abundance of omnivores/predators}
 }
 \description{
-TThis function calculates the relative or absolute abundance of four feeding types of nematodes in each sample.
+This function calculates the relative or absolute abundance of four feeding types of nematodes in each sample.
 The feeding types include bacterial feeders (Ba), fungus feeders (Fu), plant feeders (Pp), and omnivores/predators (Op).
 }
 \examples{
