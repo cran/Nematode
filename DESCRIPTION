@@ -1,7 +1,7 @@
 Package: Nematode
 Title: Ecological Indices Calculator for Nematode Communities
-Version: 0.3.0
-Date: 2026-04-07
+Version: 0.3.1
+Date: 2026-07-03
 Authors@R: c(
     person("Yuxuan", "He", , "heyuxuan0525@outlook.com", role = c("aut", "cre"),
            comment = c(ORCID = "0009-0007-1149-5554")),
@@ -24,10 +24,10 @@ Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2026-04-07 10:22:44 UTC; 15225
+Packaged: 2026-07-12 09:07:11 UTC; xuanjiu
 Author: Yuxuan He [aut, cre] (ORCID: <https://orcid.org/0009-0007-1149-5554>),
   Dong Wang [ths],
   Yuan Miao [ths]
 Maintainer: Yuxuan He <heyuxuan0525@outlook.com>
 Repository: CRAN
-Date/Publication: 2026-04-07 10:40:02 UTC
+Date/Publication: 2026-07-12 09:20:02 UTC
