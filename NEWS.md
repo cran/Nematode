@@ -1,3 +1,10 @@
+# Nematode 0.3.2 (2026-10-04)
+
+## BUG FIXES
+
+-   Fixed omissions in the Structure Index (SI) and Basic Index (BI) calculations by including the previously missing Ba5, Fu5, and Op3 functional guilds and their corresponding weighting coefficients.
+
+
 # Nematode 0.3.1 (2026-07-03)
 
 ## BUG FIXES

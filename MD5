@@ -1,10 +1,10 @@
-624e11dbe44a25024e4e670a9399fbec *DESCRIPTION
+783bb48e1f4152406dba507cf820384c *DESCRIPTION
 8729b6d5719ffa1d2a0df6ec48cc0ed7 *NAMESPACE
-7d68d9b11840616a4ddc105bdbb1a3fb *NEWS.md
+28132dca1fdb2bbe933aeadf0bab48db *NEWS.md
 2a17260402ccd6964d88a406d9e5ebbc *R/NMDS.R
 c78cc60cbfb64d49a773b7b0b6986c9c *R/check_nematode_genus.R
 eb2784dd95c5bc475a028e4d3abaee30 *R/data.R
-64323e1d3f4e5135062daa18e79f9ca9 *R/ecological_indices.R
+4e1f566c1b1126a9739240e42cbfbe10 *R/ecological_indices.R
 cc237ba97846057b91d5b7c7ba4d9c96 *R/fuzzy_genus_match.R
 a5781663ae2c2b303ad0185249116519 *R/nematode_energy_flux.R
 eda73e928dd82d5d9ab440400874b45d *R/nematode_metabolic_footprints.R

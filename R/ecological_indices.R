@@ -1436,9 +1436,14 @@ cal.WI.default <- function(data, ...) {
     Ba2 = genus_info$type == "Ba" & genus_info$CP_group == 2,
     Ba3 = genus_info$type == "Ba" & genus_info$CP_group == 3,
     Ba4 = genus_info$type == "Ba" & genus_info$CP_group == 4,
+    Ba5 = genus_info$type == "Ba" & genus_info$CP_group == 5,
+
     Fu2 = genus_info$type == "Fu" & genus_info$CP_group == 2,
     Fu3 = genus_info$type == "Fu" & genus_info$CP_group == 3,
     Fu4 = genus_info$type == "Fu" & genus_info$CP_group == 4,
+    Fu5 = genus_info$type == "Fu" & genus_info$CP_group == 5,
+
+    Op3 = genus_info$type == "Op" & genus_info$CP_group == 3,
     Op4 = genus_info$type == "Op" & genus_info$CP_group == 4,
     Op5 = genus_info$type == "Op" & genus_info$CP_group == 5
   )
@@ -1460,11 +1465,16 @@ cal.WI.default <- function(data, ...) {
     Ba2 = 0.8,
     Ba3 = 1.8,
     Ba4 = 3.2,
+    Ba5 = 5.0,
+
     Fu2 = 0.8,
     Fu3 = 1.8,
     Fu4 = 3.2,
+    Fu5 = 5.0,
+
+    Op3 = 1.8,
     Op4 = 3.2,
-    Op5 = 5
+    Op5 = 5.0
   )
   contributions <- rel_sum %>%
     dplyr::mutate(dplyr::across(dplyr::everything(), ~ .x * coefs[dplyr::cur_column()]))
@@ -1515,9 +1525,14 @@ cal.WI.default <- function(data, ...) {
     Ba2 = genus_info$type == "Ba" & genus_info$CP_group == 2,
     Ba3 = genus_info$type == "Ba" & genus_info$CP_group == 3,
     Ba4 = genus_info$type == "Ba" & genus_info$CP_group == 4,
+    Ba5 = genus_info$type == "Ba" & genus_info$CP_group == 5,
+
     Fu2 = genus_info$type == "Fu" & genus_info$CP_group == 2,
     Fu3 = genus_info$type == "Fu" & genus_info$CP_group == 3,
     Fu4 = genus_info$type == "Fu" & genus_info$CP_group == 4,
+    Fu5 = genus_info$type == "Fu" & genus_info$CP_group == 5,
+
+    Op3 = genus_info$type == "Op" & genus_info$CP_group == 3,
     Op4 = genus_info$type == "Op" & genus_info$CP_group == 4,
     Op5 = genus_info$type == "Op" & genus_info$CP_group == 5
   )
@@ -1540,11 +1555,16 @@ cal.WI.default <- function(data, ...) {
     Ba2 = 0.8,
     Ba3 = 1.8,
     Ba4 = 3.2,
+    Ba5 = 5.0,
+
     Fu2 = 0.8,
     Fu3 = 1.8,
     Fu4 = 3.2,
+    Fu5 = 5.0,
+
+    Op3 = 1.8,
     Op4 = 3.2,
-    Op5 = 5
+    Op5 = 5.0
   )
   contributions <- rel_sum %>%
     dplyr::mutate(dplyr::across(dplyr::everything(), ~ .x * coefs[dplyr::cur_column()]))
@@ -1763,7 +1783,13 @@ cal.SI.data.frame <- function(data, ...) {
     dplyr::select(dplyr::all_of(c("Ba2", "Fu2"))) %>%
     rowSums()
   s <- contributions %>%
-    dplyr::select(dplyr::all_of(c("Ba3", "Ba4", "Fu3", "Fu4", "Op4", "Op5"))) %>%
+    dplyr::select(dplyr::all_of(
+      c(
+        "Ba3", "Ba4", "Ba5",
+        "Fu3", "Fu4", "Fu5",
+        "Op3", "Op4", "Op5"
+      )
+    )) %>%
     rowSums()
   Sample.ID <- row.names(contributions)
   b <- b[Sample.ID]
@@ -1790,7 +1816,13 @@ cal.SI.matrix <- function(data, ...) {
     dplyr::select(dplyr::all_of(c("Ba2", "Fu2"))) %>%
     rowSums()
   s <- contributions %>%
-    dplyr::select(dplyr::all_of(c("Ba3", "Ba4", "Fu3", "Fu4", "Op4", "Op5"))) %>%
+    dplyr::select(dplyr::all_of(
+      c(
+        "Ba3", "Ba4", "Ba5",
+        "Fu3", "Fu4", "Fu5",
+        "Op3", "Op4", "Op5"
+      )
+    )) %>%
     rowSums()
   Sample.ID <- row.names(contributions)
   b <- b[Sample.ID]
@@ -1854,7 +1886,13 @@ cal.BI.data.frame <- function(data, ...) {
     dplyr::select(dplyr::all_of(c("Ba2", "Fu2"))) %>%
     rowSums()
   s <- contributions %>%
-    dplyr::select(dplyr::all_of(c("Ba3", "Ba4", "Fu3", "Fu4", "Op4", "Op5"))) %>%
+    dplyr::select(dplyr::all_of(
+      c(
+        "Ba3", "Ba4", "Ba5",
+        "Fu3", "Fu4", "Fu5",
+        "Op3", "Op4", "Op5"
+      )
+    )) %>%
     rowSums()
   e <- contributions %>%
     dplyr::select(dplyr::all_of(c("Ba1", "Fu2"))) %>%
@@ -1885,7 +1923,13 @@ cal.BI.matrix <- function(data, ...) {
     dplyr::select(dplyr::all_of(c("Ba2", "Fu2"))) %>%
     rowSums()
   s <- contributions %>%
-    dplyr::select(dplyr::all_of(c("Ba3", "Ba4", "Fu3", "Fu4", "Op4", "Op5"))) %>%
+    dplyr::select(dplyr::all_of(
+      c(
+        "Ba3", "Ba4", "Ba5",
+        "Fu3", "Fu4", "Fu5",
+        "Op3", "Op4", "Op5"
+      )
+    )) %>%
     rowSums()
   e <- contributions %>%
     dplyr::select(dplyr::all_of(c("Ba1", "Fu2"))) %>%
